@@ -1,0 +1,16 @@
+.ProfilePhotos-card{
+   /* height: 108px; */
+   padding: 5px;
+}
+
+.singleProfilePhotos-card:hover{
+   cursor: pointer;
+   opacity: 0.85;
+}
+
+.singleProfilePhotos-card{
+   margin: 5px;
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}

@@ -1,0 +1,61 @@
+.homepage-container {
+  display: flex;
+  background-color: #eeeff2;
+}
+
+.homepage-content {
+  /* width: 40%; */
+  margin-left: 31%;
+}
+.homepage-content {
+  height: 100vh;       
+  overflow-y: auto;     /* scroll active */
+  overflow-x: hidden;
+  box-sizing: border-box;
+  width: 540px;
+
+  /* Scrollbar hide sabhi browsers ke liye */
+  scrollbar-width: none;       
+  -ms-overflow-style: none;    /
+}
+.sidebar{
+  background-color: #eeeff2;
+  display: none;
+}
+
+@media screen and (max-width:1300px) {
+  .homepage-content{
+    width: 500px;
+    margin-left: 28%;
+  }
+}
+@media screen and (max-width:1100px) {
+  .homepage-content{
+    margin-left: 10%;
+  }
+  .sidebar{
+    display: block;
+  }
+  .sidebar button {
+    font-size: 25px;
+    margin: 20px 0px 5px 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-weight: 700;
+}
+}
+@media screen and (max-width:900px) {
+  .homepage-content{
+    margin-left: unset;
+    width: 100%;
+    margin-right: 52px;
+  }
+  .box-shadow{
+    margin-top: 10px;
+  }
+  .homepage-container{
+    justify-content: center;
+    gap: 15px;
+  }
+}

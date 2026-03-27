@@ -1,0 +1,146 @@
+.left-sidebar {          
+  padding: 5px;
+  display: flex;
+  flex-direction: column;  
+  gap: 5px;               
+  position: fixed;
+  top: 60px;
+  left: 0px;
+  overflow-y: auto;    
+  height: 90vh;          
+  width: 21.5%;
+  transition: all 0.2s ease-in;
+  /* Scrollbar hide default */
+  scrollbar-width: none;       /* Firefox */
+  -ms-overflow-style: none;    /* IE & Edge */
+}
+
+.left-sidebar::-webkit-scrollbar {
+  display: none;               /* Chrome, Safari, Opera */
+}
+
+/* Hover hone par scrollbar visible (all browsers handle) */
+.left-sidebar:hover {
+  scrollbar-width: auto;       /* Firefox */
+  -ms-overflow-style: auto;    /* Edge */
+}
+
+.left-sidebar:hover::-webkit-scrollbar {
+  display: block;
+  width: 8px;
+}
+
+/* Scrollbar thumb styling (sirf ek hi baar likhna hai) */
+.left-sidebar::-webkit-scrollbar-thumb {
+  background: #B0B3B8;
+  border-radius: 4px;
+}
+
+/* .left-sidebar::-webkit-scrollbar-thumb:hover {
+  background: #B0B3B8;
+} */
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #000000;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  font-family: "Segoe UI Historic", "Segoe UI", Helvetica, Arial, sans-serif;
+  gap: 3px;
+  cursor: pointer;
+}
+.sidebar_item_1{
+  display: flex;
+  gap: 7px;
+  padding: 3px 0px 6px 8px;
+  text-decoration: none;
+  color: #000000;
+  font-size: 16px;
+  font-family: "Segoe UI Historic", "Segoe UI", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.sidebar_item_1:hover{
+   background-color: #e4e6eb; 
+}
+.sidebar_item_1 i{
+   color: #000000;
+  font-size: 16px;
+  border-radius: 50%;
+  background-color: #e4e6eb;
+  padding: 9px 10px;
+  
+}
+.sidebar-item:hover {
+  background-color: #e4e6eb; 
+}
+
+.sidebar-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%; 
+  margin-right: 10px;
+  object-fit: cover;
+}
+
+body {
+  overflow: hidden;   
+}
+.sidebar-item.clickable {
+  cursor: pointer;
+}
+
+.cross-box{
+  display: none;
+}
+.homepage-container .left-sidebar-wrapper{
+  transform: unset;
+}
+
+@media screen and (max-width:1100px) {
+  .cross-box{
+    display: flex;
+    justify-content: end;
+  }
+  .cross-box .cross-btn{
+    color: black;
+    font-size: 45px;
+    font-weight:500;
+    background-color: transparent;
+    border: none;
+    padding: 10px;
+  }
+  .left-sidebar-wrapper{
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+    height:100vh;
+    width: 320px;
+    background-color: #cad0d8fc;
+    position: fixed;
+    top: 44px;
+    left: 0;
+    z-index: 99;
+    transform: translateX(0);
+    transition: all 0.3s ease-in;
+  }
+  .left-sidebar{
+    width: 320px;
+    height: 100%;
+    top: unset;
+    position: unset;
+  }
+}
+@media (max-width: 1100px) {
+  .left-sidebar-wrapper {
+    transform: translateX(0); 
+  }
+
+  .left-sidebar-wrapper.show {
+    transform: translateX(-100%); 
+  }
+}
